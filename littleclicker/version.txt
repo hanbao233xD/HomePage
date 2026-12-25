@@ -1,1 +1,1 @@
-15|https://littlecold.cn/littleclicker/apk/LittleClicker.apk|亲爱的用户，定时点击器Ultra 2.3 已发布~\n1.【新增】可选择是否在App重启时清除配置\n2.【新增】在点击开始前1min时，自动校准时间\n3.【新增】应用内一言\n更新方式：根据软件内提示，跳转安装最新包体即可~
+16|https://littlecold.cn/littleclicker/apk/LittleClicker.apk|亲爱的用户，定时点击器Ultra 2.4 已发布~\n1.【新增】悬浮窗小眼睛按钮，一键隐藏所有点位\n2.【优化】全新的时间选择和 NTP 配置界面\n3.【优化】新增点位默认出现在屏幕中心\n4.【修复】浅色模式下状态栏图标看不清\n5.【修复】悬浮窗折叠状态重启后丢失\n更新方式：根据软件内提示，跳转安装最新包体即可~
